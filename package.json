@@ -1,0 +1,15 @@
+{
+  "name": "pixi-websocket-server",
+  "version": "1.0.0",
+  "description": "Free WebSocket server for Pixi app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
